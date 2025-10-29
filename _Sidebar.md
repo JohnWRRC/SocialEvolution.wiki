@@ -5,6 +5,6 @@
     1. [Calça branca](Descrição)
     2. [Calça preta](Descrição)
 
-## [Mais produts](Veja mais)
+## [Mais produtos](VejaMais)
 ## [Nossa loja](Confira)
 
