@@ -1,12 +1,12 @@
 ## [Home](Home)
 ## [Produtos](Descrição)
 
-1. [Calças](Descrição geral)
-    1. [Calça branca](Descrição branca)
-    2. [Calça preta](Descrição preta)
-2. [Ternos](Descrição terno)
-3. [Camisas](Descrição camisas)
-4. [Blusas](Descrição blusas)
+1. [Calças](DescriçãoGeral)
+    1. [Calça branca](DescriçãoBranca)
+    2. [Calça preta](DescriçãoPreta)
+2. [Ternos](DescriçãoTerno)
+3. [Camisas](DescriçãoCamisas)
+4. [Blusas](DescriçãoBlusas)
 ## [Mais produtos](VejaMais)
 ## [Nossa loja](Confira)
 
