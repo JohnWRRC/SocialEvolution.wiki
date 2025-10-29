@@ -1,1 +1,1 @@
-Produtos de melhor qualidade
+Calças
